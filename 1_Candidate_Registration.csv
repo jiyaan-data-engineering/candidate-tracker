@@ -1,0 +1,14 @@
+Candidate ID	Name	Email	Phone	Source	Referred By	Experience Type	Years of Experience	GCP Certifications	Key Skills	Technology	Batch
+GCP-001	Pranav	praneeth.gcp@gmail.com	9876543210	Training		Genuine	4	PDE, ACE	GCP, BigQuery, Dataflow	GCP	7
+GCP-002	Bala Chandra Patel	balachandra.patel@gmail.com	9876543211	Training		Fake	5		Python, SQL	GCP	7
+GCP-003	Durga Koteswar	durga.koteswar@gmail.com	9876543212	Training		Genuine	4	PDE, ACE	BigQuery, Composer	GCP	7
+GCP-004	Rohith	rohit.s@company.com	9876543213	3rd Party		Semi Genuine	5		GCP, Dataproc, PySpark	GCP	NA
+GCP-005	Pradeep	pradeepkumar@gmail.com	9876543214	Training		Genuine	5.8	PDE	Dataflow, Pub/Sub	GCP	NA
+GCP-006	Vijay Bhaskar	vijay.bhaskar@gmail.com	9876543215	3rd Party		Fake	7	ACE	BigQuery, Terraform	GCP	NA
+GCP-007	Rajput Singh	rajput.singh@company.com	9876543216	3rd Party		Genuine	9	PDE	DataFusion, Airflow	GCP	NA
+GCP-008	Akhil Dheeraj	akhil.dheeraj@gmail.com	9876543217	Training		Semi Genuine	3.8		SQL, Python	GCP	8
+GCP-009	Sai Uthej	sai.uthej@gmail.com	9876543218	Training		Semi Genuine	4		BigQuery, Dataflow	GCP	7
+GCP-010	Ravi Kiran	ravikiran@gmail.com	9876543219	Training		Semi Genuine	5		Cloud Functions	GCP	8
+GCP-011	Jayachandra Prasad	jayachandra@gmail.com	9876543220	Training		Semi Genuine	5	ACE	Pub/Sub, Dataproc	GCP	9
+GCP-012	M V S Krishna P	mvskrishna@gmail.com	9876543221	3rd Party		Fake	5		BigQuery	GCP	9
+GCP-013	Divya	divya.gcp@gmail.com	9876543222	3rd Party		Fake	5		SQL	GCP	9

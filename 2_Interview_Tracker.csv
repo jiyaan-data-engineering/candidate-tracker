@@ -1,0 +1,10 @@
+Candidate ID	Candidate Name	Round	Date	Time	Company	Name of HR	HR Number	Interview Mode	Duration	Status	Overall Score	Technical Score	Communication Score	Feedback	Questions Asked	Next Step	Follow-up Date
+INT-0001	GCP-002	Round 1 - Screening	2026-02-05	10:00	TechCorp Inc	John Smith	9876543210	Video	60	Passed	7	7	8	Good communication skills	SQL Basics	Next Round	2026-02-10
+INT-0002	GCP-003	Round 2 - Technical	2026-02-10	14:00	DataBig Corp	Jane Doe	9876543211	Video	90	Passed	8	9	7	Strong GCP knowledge	BigQuery scenarios	Next Round	2026-02-15
+INT-0003	GCP-003	Round 3 - Managerial	2026-02-20	11:00	DataBig Corp	Mike Johnson	9876543212	Video	45	Passed	9	8	9	Excellent leadership traits	Team management	Offer Discussion	2026-02-25
+INT-0004	GCP-009	Round 1 - Screening	2026-03-01	10:00	CloudTech Inc	Sarah Brown	9876543213	Phone	30	Passed	6	6	7	Good basic skills	Python basics	Next Round	2026-03-05
+INT-0005	GCP-006	Round 1 - Screening	2026-03-12	09:00	Innovate Data	David Lee	9876543214	Video	45	Failed	4	3	5	Lacked required experience	Dataflow concepts	Rejected	2026-03-15
+INT-0006	GCP-007	Round 1 - Screening	2026-03-15	10:00	InfoSystems	Emily Chen	9876543215	Video	60	Passed	7	8	6	Good technical background	Cloud architecture	Next Round	2026-03-20
+INT-0007	GCP-007	Round 2 - Technical	2026-03-18	14:00	InfoSystems	Chris Taylor	9876543216	Video	90	Passed	8	9	7	Strong problem solving	Design patterns	Client Round	2026-03-22
+INT-0008	GCP-009	Round 2 - Technical	2026-03-20	11:00	CloudTech Inc	John Smith	9876543217	Video	90	Scheduled							Next Round	
+INT-0009	GCP-002	Round 2 - Technical	2026-03-25	10:00	TechCorp Inc	Jane Doe	9876543218	Video	90	Scheduled							Next Round
